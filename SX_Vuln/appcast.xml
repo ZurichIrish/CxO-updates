@@ -3,6 +3,21 @@
     <channel>
         <title>SECURIX Vuln</title>
         <item>
+            <title>6.4.1</title>
+            <pubDate>Mon, 14 Dec 2026 16:13:08 +0100</pubDate>
+            <sparkle:version>202612141611</sparkle:version>
+            <sparkle:shortVersionString>6.4.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/ZurichIrish/CxO-updates/releases/download/sx_vuln-macos/SECURIX_Vuln_v6.4.1.dmg" length="3954043" type="application/octet-stream" sparkle:edSignature="VXIWoV8s3LQw6T2s3cft7cqJMyGkphuVxl9TSnskoeAvbBAufTRdw4N4So5Q9sLGFFVKSnZqtF79fusAbDvZDw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/ZurichIrish/CxO-updates/releases/download/sx_vuln-macos/SECURIX%20Vuln202612141611-202612141427.delta" sparkle:deltaFrom="202612141427" length="322386" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="BOaQR9kF7Jp/eGWTHRzX7ZXcTFIlff7GhpdvG6ee81Ii72TC36fa4BuPknCR6/XIQf2pbSORyC02vd7hHbuWCA=="/>
+                <enclosure url="https://github.com/ZurichIrish/CxO-updates/releases/download/sx_vuln-macos/SECURIX%20Vuln202612141611-202610280903.delta" sparkle:deltaFrom="202610280903" length="1357506" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+rl4UmkEzr9GvKRZzLwvErAKiwvE/3gfj0kJQXdvCGBOdHflOS7dUNbo2jSeHC2ZQ3bRoB+Mctwz8Np82WDXBw=="/>
+                <enclosure url="https://github.com/ZurichIrish/CxO-updates/releases/download/sx_vuln-macos/SECURIX%20Vuln202612141611-202610271905.delta" sparkle:deltaFrom="202610271905" length="1402098" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="zf7BhZHgrSL4EmVkO69ytxm9+GNRlIKKFyHkA2XafRcNjGmZ2UK2zoHra9GmOXWilh2jPfXK91iQquDXnIgdCw=="/>
+                <enclosure url="https://github.com/ZurichIrish/CxO-updates/releases/download/sx_vuln-macos/SECURIX%20Vuln202612141611-202610211802.delta" sparkle:deltaFrom="202610211802" length="1404754" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="mvQ6b+PCq3zFGtZS24slD69iq2kJBirgsw9pOo6z+MIJmsrNkD/6rkJXeN5RyIklk9hcGcpsos4X7K7GJSPzCA=="/>
+                <enclosure url="https://github.com/ZurichIrish/CxO-updates/releases/download/sx_vuln-macos/SECURIX%20Vuln202612141611-202610211318.delta" sparkle:deltaFrom="202610211318" length="1442410" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ywV+mZZ7GTK33BzxLmnHIWvb87irLjz4M/BKix8Oa/2MG4OSD9zGnnqjPPkhKEGz9eA0eJfWgw23ZaThNopxCw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>6.4.0</title>
             <pubDate>Mon, 14 Dec 2026 14:29:02 +0100</pubDate>
             <sparkle:version>202612141427</sparkle:version>
